@@ -789,8 +789,7 @@ em.accent{
 @media (max-width: 640px){
   .site-header .container{ height:72px; }
   .mobile-drawer{ inset:72px 0 0 0; }
-  .credential-track{ justify-content:flex-start; overflow-x:auto; flex-wrap:nowrap; padding-bottom:4px; }
-  .credential-track .item:not(:last-child)::after{ margin-left:10px; }
+  .credential-track{ gap: 10px 20px; }
   .spec-grid{ grid-template-columns:1fr; }
   .reviews-track{ grid-template-rows: none; grid-auto-columns: 100%; }
   .reviews-head{ margin-bottom: 24px; }
