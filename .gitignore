@@ -1,3 +1,8 @@
+# Material de trabalho: não vai para o site público
+_source/
+assets/images/
+
+# Configurações locais de ferramentas
 .claude/
 .agents/
 skills-lock.json
