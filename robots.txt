@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nutricarolinevonborowski.com.br/sitemap.xml

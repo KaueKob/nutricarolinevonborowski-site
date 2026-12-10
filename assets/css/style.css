@@ -4,6 +4,15 @@
    e dos 4 quadrados do logo): lilás, rosa, azul e verde, com ameixa
    para textos fortes. Fontes da marca: Sora (títulos) e Poppins (texto).
    ============================================================ */
+
+/* Fontes servidas pelo próprio site: sem pedido ao Google Fonts,
+   carregam mais rápido e não enviam o IP do visitante a terceiros.
+   A Sora é uma fonte variável: um arquivo só para os pesos 600 a 800. */
+@font-face{ font-family:"Sora";    src:url("../fonts/sora-var.woff2") format("woff2");    font-weight:600 800; font-style:normal; font-display:swap; }
+@font-face{ font-family:"Poppins"; src:url("../fonts/poppins-400.woff2") format("woff2"); font-weight:400;     font-style:normal; font-display:swap; }
+@font-face{ font-family:"Poppins"; src:url("../fonts/poppins-500.woff2") format("woff2"); font-weight:500;     font-style:normal; font-display:swap; }
+@font-face{ font-family:"Poppins"; src:url("../fonts/poppins-600.woff2") format("woff2"); font-weight:600;     font-style:normal; font-display:swap; }
+
 :root{
   /* Cores da marca */
   --lilac:        #D6B5E6;   /* lilás: cor principal, fundo do topo */
@@ -289,8 +298,18 @@ em.accent{
   letter-spacing: -0.025em;
   font-weight:800;
 }
+/* Frase de marca logo abaixo do título principal */
+.hero-tagline{
+  margin-top: 18px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.1rem, 1.55vw, 1.3rem);
+  line-height: 1.45;
+  color: var(--plum);
+  max-width: 34ch;
+}
 .hero-copy .lede{
-  margin-top: 22px;
+  margin-top: 16px;
   font-size: 1.08rem;
   line-height:1.75;
   color: var(--plum-deep);
@@ -719,6 +738,28 @@ em.accent{
 .footer-col a{ font-size:0.9rem; overflow-wrap:anywhere; }
 .footer-col a:hover{ color:#fff; }
 .footer-bottom{ padding-top:24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:0.82rem; }
+.footer-bottom a{ text-decoration:underline; text-underline-offset:3px; }
+.footer-bottom a:hover{ color:#fff; }
+
+/* ============================================================
+   Páginas de texto (política de privacidade)
+   ============================================================ */
+.legal{ padding: 72px 0 96px; }
+.legal .container{ max-width: 780px; }
+.legal h1{ font-size: clamp(2rem, 3.6vw, 2.6rem); line-height:1.15; margin-top:14px; }
+.legal .updated{ margin-top:12px; font-size:0.9rem; color: var(--ink-soft); }
+.legal h2{ font-size:1.25rem; line-height:1.3; margin-top:44px; }
+.legal p, .legal li{ font-size:1rem; line-height:1.8; color: var(--ink); }
+.legal p{ margin-top:14px; }
+.legal ul{ margin-top:14px; display:flex; flex-direction:column; gap:8px; }
+.legal li{ padding-left:22px; position:relative; }
+.legal li::before{
+  content:""; position:absolute; left:2px; top:0.7em;
+  width:8px; height:8px; border-radius:2px;
+  background: var(--lilac); transform: rotate(45deg);
+}
+.legal a{ color: var(--plum); font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.legal .back{ margin-top:48px; }
 
 /* ============================================================
    Floating WhatsApp button
